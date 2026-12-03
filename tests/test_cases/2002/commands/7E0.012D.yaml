@@ -1,0 +1,5 @@
+command_id: 7E0.012D
+test_cases:
+- expected_values:
+    EGR_ERR: -98.4375
+  response: 7E804412D02EE
