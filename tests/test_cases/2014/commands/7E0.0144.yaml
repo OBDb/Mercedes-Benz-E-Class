@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     EQ_RAT: 1.353
   response: 7E8044144AD2F
+- expected_values:
+    EQ_RAT: 1.62399
+  response: 7E8044144CFDF

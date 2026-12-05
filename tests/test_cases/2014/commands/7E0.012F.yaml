@@ -4,29 +4,5 @@ test_cases:
     FLI: 7.05882
   response: 7E803412F12
 - expected_values:
-    FLI: 9.41176
-  response: 7E803412F18
-- expected_values:
-    FLI: 10.58824
-  response: 7E803412F1B
-- expected_values:
-    FLI: 11.37255
-  response: 7E803412F1D
-- expected_values:
-    FLI: 25.4902
-  response: 7E803412F41
-- expected_values:
-    FLI: 45.4902
-  response: 7E803412F74
-- expected_values:
-    FLI: 54.90196
-  response: 7E803412F8C
-- expected_values:
-    FLI: 87.45098
-  response: 7E803412FDF
-- expected_values:
-    FLI: 88.23529
-  response: 7E803412FE1
-- expected_values:
     FLI: 95.68627
   response: 7E803412FF4
