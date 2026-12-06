@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.222095
+test_cases:
+- expected_values:
+    ECLASS_EOT: -54
+  response: '7E80462209500'
+- expected_values:
+    ECLASS_EOT: 174.15
+  response: 7E804622095A9
+- expected_values:
+    ECLASS_EOT: 175.5
+  response: 7E804622095AA
+- expected_values:
+    ECLASS_EOT: 176.85
+  response: 7E804622095AB
+- expected_values:
+    ECLASS_EOT: 178.2
+  response: 7E804622095AC
+- expected_values:
+    ECLASS_EOT: 179.55
+  response: 7E804622095AD
+- expected_values:
+    ECLASS_EOT: 180.9
+  response: 7E804622095AE
+- expected_values:
+    ECLASS_EOT: 187.65
+  response: 7E804622095B3
+- expected_values:
+    ECLASS_EOT: 189
+  response: 7E804622095B4
