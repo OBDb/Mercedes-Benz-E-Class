@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222030
+test_cases:
+- expected_values:
+    ECLASS_FUEL_TANK_LEVEL: 0
+  response: '7E8056220300000'
+- expected_values:
+    ECLASS_FUEL_TANK_LEVEL: 30.9798
+  response: '7E8056220300136'
+- expected_values:
+    ECLASS_FUEL_TANK_LEVEL: 31.97914
+  response: '7E8056220300140'

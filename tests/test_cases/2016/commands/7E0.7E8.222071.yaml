@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.222071
+test_cases:
+- expected_values:
+    ECLASS_FUEL_RAIL_P: 14715.67587
+  response: 7E80562207172FF
+- expected_values:
+    ECLASS_FUEL_RAIL_P: 14852.64028
+  response: '7E8056220717411'
+- expected_values:
+    ECLASS_FUEL_RAIL_P: 20557.15786
+  response: 7E805622071A0A5
