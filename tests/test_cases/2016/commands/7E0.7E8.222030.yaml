@@ -4,6 +4,9 @@ test_cases:
     ECLASS_FUEL_TANK_LEVEL: 0
   response: '7E8056220300000'
 - expected_values:
+    ECLASS_FUEL_TANK_LEVEL: 29.98045
+  response: 7E805622030012C
+- expected_values:
     ECLASS_FUEL_TANK_LEVEL: 30.9798
   response: '7E8056220300136'
 - expected_values:

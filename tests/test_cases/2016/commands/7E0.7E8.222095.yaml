@@ -22,6 +22,9 @@ test_cases:
     ECLASS_EOT: 180.9
   response: 7E804622095AE
 - expected_values:
+    ECLASS_EOT: 182.25
+  response: 7E804622095AF
+- expected_values:
     ECLASS_EOT: 187.65
   response: 7E804622095B3
 - expected_values:
