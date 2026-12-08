@@ -16,7 +16,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "016B"}, "freq": 30,
   "signals": [
-    {"id": "ECLASS_ODO", "path": "Trips", "fmt": {"bix": 288, "len": 16, "max": 131070, "mul": 2, "unit": "kilometers" }, "name": "Odometer"}
+    {"id": "ECLASS_ODO", "path": "Trips", "fmt": {"bix": 288, "len": 16, "max": 131070, "mul": 2, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "016F"}, "freq": 5,
   "signals": [
@@ -28,7 +28,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2030"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2019 },
   "signals": [
-    {"id": "ECLASS_FUEL_TANK_LEVEL", "path": "Fuel", "fmt": { "len": 16, "max": 6549, "mul": 0.099934824, "unit": "liters" }, "name": "Fuel tank level"}
+    {"id": "ECLASS_FUEL_TANK_LEVEL", "path": "Fuel", "fmt": { "len": 16, "max": 6549, "mul": 0.099934824, "unit": "liters" }, "name": "Fuel tank level", "suggestedMetric": "fuelTankLevel"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2071"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2019 },
   "signals": [
