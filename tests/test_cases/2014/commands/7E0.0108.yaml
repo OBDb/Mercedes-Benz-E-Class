@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SHRTFT2: -6.25
   response: '7E803410878'
+- expected_values:
+    SHRTFT2: 4.6875
+  response: '7E803410886'
