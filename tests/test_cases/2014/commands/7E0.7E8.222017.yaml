@@ -6,3 +6,24 @@ test_cases:
 - expected_values:
     ECLASS_RADIATOR_T: 505.34375
   response: '7E8056220170231'
+- expected_values:
+    ECLASS_RADIATOR_T: 537.40625
+  response: '7E8056220170257'
+- expected_values:
+    ECLASS_RADIATOR_T: 704.46875
+  response: 7E805622017031D
+- expected_values:
+    ECLASS_RADIATOR_T: 807.40625
+  response: '7E8056220170397'
+- expected_values:
+    ECLASS_RADIATOR_T: 822.59375
+  response: 7E80562201703A9
+- expected_values:
+    ECLASS_RADIATOR_T: 869.84375
+  response: 7E80562201703E1
+- expected_values:
+    ECLASS_RADIATOR_T: 945.78125
+  response: 7E805622017043B
+- expected_values:
+    ECLASS_RADIATOR_T: 950.84375
+  response: '7E8056220170441'

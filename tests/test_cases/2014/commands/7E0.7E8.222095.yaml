@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     ECLASS_EOT: 201.15
   response: 7E804622095BD
+- expected_values:
+    ECLASS_EOT: 202.5
+  response: 7E804622095BE
+- expected_values:
+    ECLASS_EOT: 203.85
+  response: 7E804622095BF
+- expected_values:
+    ECLASS_EOT: 205.2
+  response: 7E804622095C0
