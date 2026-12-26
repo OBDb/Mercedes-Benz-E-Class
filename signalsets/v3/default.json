@@ -22,6 +22,18 @@
   "signals": [
     {"id": "ECLASS_FUEL_T", "path": "Fuel", "fmt": {"bix": 128, "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0444"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_DPF_LOAD", "path": "Emissions", "fmt": { "len": 16, "max": 9363, "div": 7, "unit": "percent" }, "name": "DPF fill level"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "140C"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_GEAR_CODE", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine controller gear code"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1414"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_FUEL_VOL", "path": "Fuel", "fmt": { "len": 8, "max": 68, "mul": 1321, "div": 5000, "unit": "gallons" }, "name": "Tank fuel volume"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2017"}, "freq": 5, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2019 },
   "signals": [
     {"id": "ECLASS_RADIATOR_T", "path": "Engine", "fmt": { "len": 16, "max": 55327, "mul": 27, "div": 32, "add": 32, "unit": "fahrenheit" }, "name": "Radiator temperature"}
@@ -37,6 +49,62 @@
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "2095"}, "freq": 5, "dbgfilter": { "to": 2013, "years": [2015, 2017], "from": 2019 },
   "signals": [
     {"id": "ECLASS_EOT", "path": "Engine", "fmt": { "len": 8, "max": 290, "min": -54, "mul": 27, "div": 20, "add": -54, "unit": "fahrenheit" }, "name": "Engine oil temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2529"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_DPF_REGEN_COUNT", "path": "Emissions", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "DPF regeneration count"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2961"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_PRE_CAT_T", "path": "Emissions", "fmt": { "len": 16, "max": 11338, "min": -459, "mul": 9, "div": 50, "add": -459, "unit": "fahrenheit" }, "name": "Exhaust temperature before catalyst"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2984"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_PRE_SCR_T", "path": "Emissions", "fmt": { "len": 16, "max": 11338, "min": -459, "mul": 9, "div": 50, "add": -459, "unit": "fahrenheit" }, "name": "Exhaust temperature before SCR"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2BB8"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_PUMP_DUTY", "path": "Fuel", "fmt": { "len": 8, "max": 128, "div": 2, "nullmax": 100.5, "unit": "percent" }, "name": "Fuel pump duty cycle"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8000"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_EXH_P", "path": "Emissions", "fmt": { "len": 16, "max": 951, "mul": 29, "div": 2000, "unit": "psi" }, "name": "Exhaust pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8008"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_BARO", "path": "Climate", "fmt": { "len": 16, "max": 951, "mul": 29, "div": 2000, "unit": "psi" }, "name": "Atmospheric pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8010"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_BOOST_P_ABS", "path": "Engine", "fmt": { "len": 16, "max": 951, "mul": 29, "div": 2000, "unit": "psi" }, "name": "Absolute boost pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8020"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_PRE_DPF_T", "path": "Emissions", "fmt": { "len": 16, "max": 11338, "min": -459, "mul": 9, "div": 50, "add": -459, "unit": "fahrenheit" }, "name": "Exhaust temperature before DPF"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8022"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_CHARGE_AIR_T", "path": "Engine", "fmt": { "len": 16, "max": 11338, "min": -459, "mul": 9, "div": 50, "add": -459, "unit": "fahrenheit" }, "name": "Charge air temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8028"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_AMBIENT_T", "path": "Engine", "fmt": { "len": 16, "max": 11338, "min": -459, "mul": 9, "div": 50, "add": -459, "unit": "fahrenheit" }, "name": "Ambient temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8032"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_OIL_T", "path": "Engine", "fmt": { "len": 16, "max": 11337, "min": -460, "mul": 9, "div": 50, "add": -460, "unit": "fahrenheit" }, "name": "Engine oil temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8060"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_DIESEL_T", "path": "Engine", "fmt": { "len": 16, "max": 11338, "min": -459, "mul": 9, "div": 50, "add": -459, "unit": "fahrenheit" }, "name": "Fuel temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8070"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_RAIL_P", "path": "Fuel", "fmt": { "len": 16, "max": 95026, "mul": 29, "div": 20, "unit": "psi" }, "name": "Fuel rail pressure"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "8E2C"}, "freq": 120, "filter": { "from": 2014, "to": 2016 },
+  "signals": [
+    {"id": "ECLASS_E250_PRE_TURBO_T", "path": "Emissions", "fmt": { "len": 16, "max": 11338, "min": -459, "mul": 9, "div": 50, "add": -459, "unit": "fahrenheit" }, "name": "Exhaust temperature before turbo"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "30"}, "freq": 5,
   "signals": [

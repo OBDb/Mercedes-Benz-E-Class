@@ -1,0 +1,15 @@
+# Synthetic single-frame decoder cases. No vehicle capture.
+command_id: 7E0.7E8.22140C|f=2014-2016
+test_cases:
+- expected_values:
+    ECLASS_E250_GEAR_CODE: 0.0
+  response: 7E80462140C00
+- expected_values:
+    ECLASS_E250_GEAR_CODE: 1.0
+  response: 7E80462140C01
+- expected_values:
+    ECLASS_E250_GEAR_CODE: 128.0
+  response: 7E80462140C80
+- expected_values:
+    ECLASS_E250_GEAR_CODE: 255.0
+  response: 7E80462140CFF

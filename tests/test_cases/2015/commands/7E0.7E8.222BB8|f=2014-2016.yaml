@@ -1,0 +1,21 @@
+# Synthetic single-frame decoder cases. No vehicle capture.
+command_id: 7E0.7E8.222BB8|f=2014-2016
+test_cases:
+- expected_values:
+    ECLASS_E250_PUMP_DUTY: 0.0
+  response: 7E804622BB800
+- expected_values:
+    ECLASS_E250_PUMP_DUTY: 0.5
+  response: 7E804622BB801
+- expected_values:
+    ECLASS_E250_PUMP_DUTY: 64.0
+  response: 7E804622BB880
+- expected_values:
+    ECLASS_E250_PUMP_DUTY: 100.0
+  response: 7E804622BB8C8
+- expected_values:
+    ECLASS_E250_PUMP_DUTY: null
+  response: 7E804622BB8C9
+- expected_values:
+    ECLASS_E250_PUMP_DUTY: null
+  response: 7E804622BB8FF

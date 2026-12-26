@@ -1,0 +1,18 @@
+# Synthetic single-frame decoder cases. No vehicle capture.
+command_id: 7E0.7E8.220444|f=2014-2016
+test_cases:
+- expected_values:
+    ECLASS_E250_DPF_LOAD: 0.0
+  response: 7E8056204440000
+- expected_values:
+    ECLASS_E250_DPF_LOAD: 41.571429
+  response: 7E8056204440123
+- expected_values:
+    ECLASS_E250_DPF_LOAD: 428.571429
+  response: 7E8056204440BB8
+- expected_values:
+    ECLASS_E250_DPF_LOAD: 4681.285714
+  response: 7E8056204448001
+- expected_values:
+    ECLASS_E250_DPF_LOAD: 9362.142857
+  response: 7E805620444FFFF

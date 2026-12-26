@@ -1,0 +1,18 @@
+# Synthetic single-frame decoder cases. No vehicle capture.
+command_id: 7E0.7E8.222961|f=2014-2016
+test_cases:
+- expected_values:
+    ECLASS_E250_PRE_CAT_T: -459.0
+  response: 7E8056229610000
+- expected_values:
+    ECLASS_E250_PRE_CAT_T: -406.62
+  response: 7E8056229610123
+- expected_values:
+    ECLASS_E250_PRE_CAT_T: 81.0
+  response: 7E8056229610BB8
+- expected_values:
+    ECLASS_E250_PRE_CAT_T: 5439.42
+  response: 7E8056229618001
+- expected_values:
+    ECLASS_E250_PRE_CAT_T: 11337.3
+  response: 7E805622961FFFF
